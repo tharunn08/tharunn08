@@ -19,13 +19,13 @@ JavaScript · TypeScript · HTML · CSS · SQL · Python (basic) · Java (basic)
 React.js · Vite · React Router · Tailwind CSS · Responsive design
 
 **Backend**
-Node.js · Express.js · REST APIs · JWT authentication · Razorpay payment integration
+Node.js · Express.js · REST APIs · JWT authentication · Razorpay payment integration · FastAPI (basic)
 
 **Databases**
-MySQL · SQLite
+MySQL · SQLite · Supabase (PostgreSQL)
 
 **Cloud & Deployment**
-Hostinger · Vercel · GitHub Pages · Docker · GitHub Actions (CI/CD)
+Hostinger · Vercel · Render · GitHub Pages · Docker · GitHub Actions (CI/CD)
 
 **Tools**
 Git & GitHub · VS Code · Postman
