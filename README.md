@@ -50,6 +50,6 @@ Git & GitHub · VS Code · Postman
 
 ## Connect
 
-- 💼 LinkedIn: [Tharun Kumar B S](https://www.linkedin.com/in/tharun-kumar-b-s-a32951338)
+- 💼 LinkedIn: [Tharun Kumar B S](https://www.linkedin.com/in/tharunkumarbs)
 - 📧 Email: [tharunkumarbs8@gmail.com](mailto:tharunkumarbs8@gmail.com)
 - 🌐 GitHub: [github.com/tharunn08](https://github.com/tharunn08)
