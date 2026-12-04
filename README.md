@@ -39,7 +39,7 @@ Git & GitHub · VS Code · Postman
 | [**IXITEK**](https://github.com/tharunn08/ixitek) | B2B e-commerce, international trade and ERP-lite platform — [ixitek.com](https://ixitek.com) | React, Node.js, Express, MySQL, Docker, GitHub Actions |
 | [**PB Bake House**](https://github.com/tharunn08/pb-bakee-house) | Bakery ordering platform with customer storefront and admin panel — [pbbakehouse.com](https://pbbakehouse.com) | Node.js, Express, MySQL, Socket.IO, Hostinger |
 | [**T G Rao and Co.**](https://github.com/tharunn08/tgrao-website) | Website for a Chartered Accountants firm in Bengaluru — [live site](https://tgrao-website.vercel.app) | React, Vite, Tailwind CSS, Framer Motion, Vercel |
-| [**TrionCode Solutions**](https://github.com/tharunn08/TrionCode) | Responsive company website for a web development agency — [live site](https://tharunn08.github.io/TrionCode/) | HTML, CSS, JavaScript, GitHub Pages |
+| [**TrionCode Solutions**](https://github.com/tharunn08/TrionCode) | Responsive company website for a web development agency — [trioncodesolutions.tech](https://trioncodesolutions.tech) | HTML, CSS, JavaScript |
 
 ## Current Learning Focus
 
